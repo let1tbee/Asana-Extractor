@@ -91,6 +91,9 @@ Asana API → Extract Task Data → Calculate Metrics → Google Sheets API → 
 
 The application generates a Google Sheet file with tasks. Google sheet example could be found in 'Asana_extractor_example.xlsx'
 
+<img width="1280" height="466" alt="зображення" src="https://github.com/user-attachments/assets/200ecb51-fba2-478d-b17a-f3bbb43c0c20" />
+
+
 ## 📝 Logging
 
 All operations are logged to:
